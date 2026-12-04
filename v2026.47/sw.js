@@ -36,7 +36,7 @@
 //   visit after that. Nothing is shown to the user — the browser chrome
 //   already handles the "update available" UX.
 
-const CACHE_VERSION = "v1"; // stamped by the Pages workflow (bundle hash)
+const CACHE_VERSION = "2026.47"; // stamped by the Pages workflow (bundle hash)
 const CACHE_NAME = `ocs-app-${CACHE_VERSION}`;
 const SHELL_URL = new URL("./", self.registration.scope);
 
