@@ -1,9 +1,10 @@
 /* @ts-self-types="./ocs_web_worker.d.ts" */
 
 /**
- * Parse DWG/DXF on a dedicated browser worker and return a compact serialized
- * document. The main wasm instance only deserializes and installs it, so the
- * expensive bit/handle/object decode never occupies the browser UI thread.
+ * Parse DWG/DXF (or a listed converter's format) on a dedicated browser
+ * worker and return a compact serialized document. The main wasm instance
+ * only deserializes and installs it, so the expensive bit/handle/object
+ * decode never occupies the browser UI thread.
  * @param {string} name
  * @param {Uint8Array} bytes
  * @param {boolean} recovery_mode
@@ -89,6 +90,9 @@ function __wbg_get_imports() {
                 wasm.__wbindgen_free(deferred0_0, deferred0_1, 1);
             }
         },
+        __wbg_getRandomValues_a8ddca022803a145: function() { return handleError(function (arg0, arg1) {
+            globalThis.crypto.getRandomValues(getArrayU8FromWasm0(arg0, arg1));
+        }, arguments); },
         __wbg_length_32ed9a279acd054c: function(arg0) {
             const ret = arg0.length;
             return ret;
@@ -107,6 +111,10 @@ function __wbg_get_imports() {
         },
         __wbg_now_2c95c9de01293173: function(arg0) {
             const ret = arg0.now();
+            return ret;
+        },
+        __wbg_now_a3af9a2f4bbaa4d1: function() {
+            const ret = Date.now();
             return ret;
         },
         __wbg_performance_7a3ffd0b17f663ad: function(arg0) {

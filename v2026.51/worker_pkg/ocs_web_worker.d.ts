@@ -2,9 +2,10 @@
 /* eslint-disable */
 
 /**
- * Parse DWG/DXF on a dedicated browser worker and return a compact serialized
- * document. The main wasm instance only deserializes and installs it, so the
- * expensive bit/handle/object decode never occupies the browser UI thread.
+ * Parse DWG/DXF (or a listed converter's format) on a dedicated browser
+ * worker and return a compact serialized document. The main wasm instance
+ * only deserializes and installs it, so the expensive bit/handle/object
+ * decode never occupies the browser UI thread.
  */
 export function parse_document(name: string, bytes: Uint8Array, recovery_mode: boolean, initial_error: string, report_stage: Function): Uint8Array;
 

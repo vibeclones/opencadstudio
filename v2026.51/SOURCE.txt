@@ -1,0 +1,4 @@
+Built from HakanSeven12/OpenCADStudio at tag v2026.51
+https://github.com/HakanSeven12/OpenCADStudio/tree/v2026.51
+
+Changed for hosting: GitHub refuses files over 100 MB, so the program file is stored compressed (.wasm.gz) and a script added to index.html unpacks it.
